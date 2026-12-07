@@ -67,6 +67,11 @@ header img {
     display: block;
 }
 
+#menuToggle,
+.menuHamburguesa{
+    display: none;
+}
+
 nav ul {
     list-style: none;
     display: flex;

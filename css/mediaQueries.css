@@ -1,0 +1,73 @@
+@media (max-width: 1024px) {
+  .destacados {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .imgHistoria {
+    object-position: right center;
+  }
+
+  .grillaFacciones {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .imgFaccion {
+    height: 140px;
+  }
+}
+
+@media (max-width: 426px) {
+    header{
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .iconoHamburguesa{
+        display: block;
+        font-size: 2rem;
+        color: var(--acento-principal);
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 20px;
+        width: max-content;
+        min-width: 180px;
+        background-color: var(--bg-tarjeta);
+        border: 1px solid var(--borde-principal);
+        border-radius: 4px;
+        padding: 10px 15px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+    }
+
+    #menuToggle:checked ~ nav {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 4px;
+    }
+    nav a{
+        padding: 8px 10px;
+    }
+
+    nav li ul {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        width: 100%;
+        border: none;
+        border-left: 2px solid var(--borde-principal);
+        box-shadow: none;
+        margin-left: 12px;
+        padding-left: 8px;
+        background-color: transparent;
+    }
+
+    
+}
