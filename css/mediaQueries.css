@@ -1,74 +1,80 @@
 @media (max-width: 1024px) {
-  .destacados {
-    display: flex;
-    flex-direction: column;
-  }
+    .destacados {
+        display: flex;
+        flex-direction: column;
+    }
 
-  .columna1{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 28px;
-    row-gap: 12px;
-    align-content: center;
-  }
+    .columna1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 28px;
+        row-gap: 12px;
+        align-content: center;
+    }
 
-  .columna1 img {
-    grid-column: 1;
-    grid-row: 1/4;
-    height: 100%;
-    max-height: none;
-  }
+    .columna1 img {
+        grid-column: 1;
+        grid-row: 1/4;
+        height: 100%;
+        max-height: none;
+    }
 
-  .columna1 h2,
-  .columna1 p,
-  .columna1 .boton {
-    grid-column: 2;
-  }
-  .columna1 .boton {
-    justify-self: start;
-    margin-top: 6px;
-  }
+    .columna1 h2,
+    .columna1 p,
+    .columna1 .boton {
+        grid-column: 2;
+    }
 
-  .columna2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 28px;
-    row-gap: 12px;
-    align-content: center;
-  }
+    .columna1 .boton {
+        justify-self: start;
+        margin-top: 6px;
+    }
 
-  .columna2 h2,
-  .columna2 p {
-    grid-column: 1;
-  }
+    .columna2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 28px;
+        row-gap: 12px;
+        align-content: center;
+    }
 
-  .columna2 img {
-    grid-column: 2;
-    grid-row: 1/3;
-    height: 100%;
-    max-height: none;
-  }
+    .columna2 h2,
+    .columna2 p {
+        grid-column: 1;
+    }
 
-  .imgHistoria {
-    object-position: right center;
-  }
+    .columna2 img {
+        grid-column: 2;
+        grid-row: 1/3;
+        height: 100%;
+        max-height: none;
+    }
 
-  .grillaFacciones {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .imgHistoria {
+        object-position: right center;
+    }
 
-  .imgFaccion {
-    height: 140px;
-  }
+    .grillaFacciones {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .imgFaccion {
+        height: 140px;
+    }
+
+    .grillaPersonajes,
+    .grillaFacciones {
+        grid-template-columns: repeat(2, 2fr);
+    }
 }
 
 @media (max-width: 426px) {
-    header{
+    header {
         padding: 15px 20px;
         flex-wrap: wrap;
     }
 
-    .iconoHamburguesa{
+    .iconoHamburguesa {
         display: block;
         font-size: 2rem;
         color: var(--acento-principal);
@@ -89,7 +95,7 @@
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
     }
 
-    #menuToggle:checked ~ nav {
+    #menuToggle:checked~nav {
         display: block;
     }
 
@@ -97,7 +103,8 @@
         flex-direction: column;
         gap: 4px;
     }
-    nav a{
+
+    nav a {
         padding: 8px 10px;
     }
 
@@ -178,14 +185,14 @@
         font-size: 0.9rem;
     }
 
-    .seccionHistoria, 
+    .seccionHistoria,
     .seccionPersonajes,
     .seccionUbicaciones,
     .seccionContacto {
         padding-top: 22px;
     }
 
-    .seccionHistoria h1, 
+    .seccionHistoria h1,
     .seccionPersonajes h1,
     .seccionUbicaciones h1,
     .seccionContacto h1 {
@@ -270,6 +277,7 @@
     }
 
     @media (hover: none) {
+
         .tarjetaFaccion:hover,
         .tarjetaPlaneta:hover,
         .tarjetaPersonaje:hover {
