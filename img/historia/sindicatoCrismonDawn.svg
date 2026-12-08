@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512">
-	<mask id="cutouts">
-		<rect x="-256" y="-256" width="512" height="512" fill="#FFF"/>
-		<path d="M215.6544,0A215.6544 215.6544 0 0 0 -215.6544,0H-172.3392A172.3392 172.3392 0 0 1 172.3392,0ZM-172.3392,0A172.3392 172.3392 0 0 0 172.3392,0H138.1888A138.1888 138.1888 0 0 1 -138.1888,0ZM138.1888,0A138.1888 138.1888 0 0 0 -138.1888,0Z"/>
-	</mask>
-	<circle r="232.7552" fill="#8F7038" mask="url(#cutouts)"/>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+
+      .st1 {
+        mask: url(#mask);
+      }
+
+      .st2 {
+        fill: #e5a93b;
+      }
+    </style>
+    <mask id="mask" x="0" y="0" width="512" height="512" maskUnits="userSpaceOnUse">
+      <g id="cutouts">
+        <rect class="st0" width="512" height="512"/>
+        <path d="M471.7,256c0-119.1-96.6-215.7-215.7-215.7S40.3,136.9,40.3,256h43.3c0-95.2,77.2-172.3,172.3-172.3s172.3,77.2,172.3,172.3h43.3ZM83.7,256c0,95.2,77.2,172.3,172.3,172.3s172.3-77.2,172.3-172.3h-34.2c0,76.3-61.9,138.2-138.2,138.2-76.3,0-138.1-61.9-138.2-138.2h-34.2ZM394.2,256c0-76.3-61.9-138.2-138.2-138.2-76.3,0-138.1,61.9-138.2,138.2h276.4Z"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="st1">
+    <circle class="st2" cx="256" cy="256" r="232.8"/>
+  </g>
 </svg>

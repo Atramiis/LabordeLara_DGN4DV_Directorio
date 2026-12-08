@@ -268,4 +268,34 @@
     .mensajeError h2 {
         font-size: 1.15rem;
     }
+
+    @media (hover: none) {
+        .tarjetaFaccion:hover,
+        .tarjetaPlaneta:hover,
+        .tarjetaPersonaje:hover {
+            transform: none;
+            border-color: var(--borde-principal);
+        }
+
+        .tarjetaFaccion:hover h3 {
+            color: var(--texto-principal);
+        }
+
+        .tarjetaFaccion:active,
+        .tarjetaPersonaje:active,
+        .tarjetaPlaneta:active {
+            transform: scale(0.98);
+            border-color: var(--acento-principal);
+        }
+
+        .tarjetaFaccion:active h3 {
+            color: var(--acento-principal);
+        }
+
+        .boton:active,
+        .botonForm:active {
+            background-color: var(--acento-hover);
+            transform: scale(0.98);
+        }
+    }
 }
