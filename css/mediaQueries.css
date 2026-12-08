@@ -63,7 +63,7 @@
     }
 
     .grillaPersonajes,
-    .grillaFacciones {
+    .grillaUbicacion {
         grid-template-columns: repeat(2, 2fr);
     }
 }
